@@ -1,0 +1,13 @@
+{
+  "name": "Susana García Idañez, Procuradora de los Tribunales en Murcia",
+  "short_name": "S. García Idañez",
+  "lang": "es",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#eef1f4",
+  "theme_color": "#1a2238",
+  "icons": [
+    { "src": "img/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
