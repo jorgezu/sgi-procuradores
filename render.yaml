@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=https://render.com/schema/render.yaml.json
+
+services:
+  - type: web
+    name: sgi-procuradores
+    runtime: static
+    buildCommand: echo "Static site ready"
+    staticPublishPath: .
+    domains:
+      - sgiprocuradores.com
