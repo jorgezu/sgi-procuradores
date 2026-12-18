@@ -4,7 +4,10 @@ services:
   - type: web
     name: sgi-procuradores
     runtime: static
-    buildCommand: echo "Static site ready"
-    staticPublishPath: .
+    buildCommand: sh scripts/build-static.sh
+    staticPublishPath: dist
     domains:
       - sgiprocuradores.com
+    envVars:
+      - key: LEGAL_NIF
+        sync: false
