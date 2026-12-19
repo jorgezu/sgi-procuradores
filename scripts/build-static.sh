@@ -10,6 +10,7 @@ mkdir -p "$output_dir"
 cp -R \
   aviso-legal.html \
   favicon.ico \
+  googlef63ee1df7e137a7b.html \
   index.html \
   privacidad.html \
   robots.txt \
